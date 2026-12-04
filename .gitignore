@@ -1,3 +1,6 @@
 /docs/_build
 
 .DS_Store
+/docs/content
+/docs/content/index.rst
+/docs/sg_execution_times.rst
