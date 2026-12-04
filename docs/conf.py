@@ -27,6 +27,10 @@ exclude_patterns = ["_build", "Thumbs.db", ".DS_Store"]
 html_theme = "pydata_sphinx_theme"
 html_static_path = ["_static"]
 html_theme_options = {
+    "logo": {
+        "image_light": "images/logo.png",
+        "image_dark": "images/logo.png",
+    },
     "github_url": "https://github.com/ResearchAxolotl/software-in-research",
 }
 html_sidebars = {
