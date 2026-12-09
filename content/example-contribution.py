@@ -1,7 +1,7 @@
 """
 Example Contribution
 ====================
-A minimal example of how you can create a `.py` file such as this to make contributions to code club.
+A minimal example of how you can create a ``.py`` file such as this to make contributions to code club.
 
 We use Python files, which are automatically ran, and converted to documentation pages on this website.
 
