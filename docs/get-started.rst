@@ -26,7 +26,7 @@ The steps are as follows:
 .. _`Open Topics`: open-topics.html
 .. _`Fork`: https://docs.github.com/en/pull-requests/how-tos/work-with-forks/fork-a-repo
 .. _`clone`: https://docs.github.com/en/pull-requests/how-tos/work-with-forks/fork-a-repo#cloning-your-forked-repository
-.. _`our guide`: content/guide.html
+.. _`our guide`: content/example-contribution.html
 .. _`other examples`: content/index.html
 .. _`pull request`: https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-a-pull-request
 
