@@ -31,7 +31,7 @@ html_theme_options = {
         "image_light": "images/logo.png",
         "image_dark": "images/logo.png",
     },
-    "github_url": "https://github.com/ResearchAxolotl/software-in-research",
+    "github_url": "https://github.com/DIASAstro/code-club",
 }
 html_sidebars = {
     # Add pages here to remove their left sidebar.
