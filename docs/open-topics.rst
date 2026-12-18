@@ -18,6 +18,11 @@ The below are all topics yet to be covered in code club. If you want to suggest 
         :link-type: ref
         :link-new-tab:
 
+    .. grid-item-card::  Source Control
+        :link: source-control
+        :link-type: ref
+        :link-new-tab:
+
 .. _contributing-code:
 
 Contributing code to existing codebases
@@ -66,3 +71,22 @@ A code club on this topic may include:
 .. _`astropy`: https://github.com/astropy/astropy
 .. _`sunpy`: https://github.com/sunpy/sunpy
 .. _`plasmapy`: https://github.com/PlasmaPy/PlasmaPy
+
+
+.. _source-control:
+
+Source Control
+^^^^^^^^^^^^^^
+
+Source control is a foundational practice for tracking how your code changes over time, collaborating safely with others and sharing work openly without losing history.
+In scientific research, software reliability directly affects whether results can be reproduced, audited and trusted. Especially where code is used in operational environments. Furthermore, clean source control ensures that code can be easily updated and upgraded.
+
+*Questions to guide your research:*
+
+- Why version control (such as Git) beats syncing folders on OneDrive or emailing archives.
+- How collaborative workflows handle branching, merging and resolving conflicts.
+- How source control supports open-source sharing, citation/dissemination and reviewable comments.
+
+A code club on this topic may include:
+
+- A before and after comparison showing how a shared cloud storage workflow breaks down (duplicate files, unclear edits, lost history) versus a simple Git branch-and-merge.
