@@ -18,6 +18,11 @@ The below are all topics yet to be covered in code club. If you want to suggest 
         :link-type: ref
         :link-new-tab:
 
+    .. grid-item-card::  Standards
+        :link: standards
+        :link-type: ref
+        :link-new-tab:
+
 .. _contributing-code:
 
 Contributing code to existing codebases
@@ -66,3 +71,24 @@ A code club on this topic may include:
 .. _`astropy`: https://github.com/astropy/astropy
 .. _`sunpy`: https://github.com/sunpy/sunpy
 .. _`plasmapy`: https://github.com/PlasmaPy/PlasmaPy
+
+
+.. _standards:
+
+Standards
+^^^^^^^^^
+
+In research, the quality of our code is vital to enable the understanding and reproducibility of our work.
+The scope of standards in programming is broad and ranges from small notes in inline comments, to vast documentation websites.
+
+However, it is not always clear how strict we need to be with our projects.
+For instance, the standards required for a publication differ for what goes into a Python package, and both differ again from a larger-scale pipeline.
+
+*Questions to guide your research:*
+
+- What is PEP 8, why is the styling of my code important?
+- How can I make my code projects cite-able?
+- What tools exist to make it easier to reproduce my work?
+- What are modern journal requirements for code supporting a publication?
+
+A code club on this topic may include the showcase of examples of code repositories for a package, a publication, and a pipeline, and compare the differences.
