@@ -18,6 +18,11 @@ The below are all topics yet to be covered in code club. If you want to suggest 
         :link-type: ref
         :link-new-tab:
 
+    .. grid-item-card::  Why Python?
+        :link: why-python
+        :link-type: ref
+        :link-new-tab:
+
 .. _contributing-code:
 
 Contributing code to existing codebases
@@ -66,3 +71,23 @@ A code club on this topic may include:
 .. _`astropy`: https://github.com/astropy/astropy
 .. _`sunpy`: https://github.com/sunpy/sunpy
 .. _`plasmapy`: https://github.com/PlasmaPy/PlasmaPy
+
+
+.. _why-python?:
+
+Why Python?
+^^^^^^^^^^^
+
+Understanding programming paradigms and fit for purpose design decisions is important for scientific software development.
+This topic could briefly cover why Python is frequently chosen over other languages such as C and IDL.
+Sometimes our simple scripts can grow into large files with 1000's of lines of code. This topic *could* also present a high level overview of when to move away from `spaghetti code`_.
+
+*Questions that can guide your research:*
+
+- Why is Python so often used in science and research software?
+- When is it appropriate to consider other languages?
+- When to switch away from scripting in favour of structured, modular code.
+
+.. _`spaghetti code`: https://www.ibm.com/think/topics/spaghetti-code
+
+
